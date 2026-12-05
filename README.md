@@ -4,7 +4,7 @@
 
 I'm a Web Developer with a Bachelor's degree in Information Technology, focused on building modern, responsive, and user-friendly web applications.
 
-My main focus is frontend development with React and TypeScript, while continuously improving my backend skills with Node.js, Express, and MongoDB.
+My main focus is frontend development with React, while continuously improving my backend skills with Node.js, Express, and MongoDB.
 
 
 ## Tech Stack
