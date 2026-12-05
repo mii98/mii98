@@ -27,3 +27,7 @@ My main focus is frontend development with React, while continuously improving m
 <a href="https://www.linkedin.com/in/mirko-ivancic98/">
   <img src="https://skillicons.dev/icons?i=linkedin" width="28" alt="LinkedIn">
 </a>
+
+<a href="https://mirko-ivancic-portfolio.onrender.com">
+  <img src="https://skillicons.dev/icons?i=html" width="28" alt="Portfolio">
+</a>
