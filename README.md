@@ -29,5 +29,5 @@ My main focus is frontend development with React, while continuously improving m
 </a>
 
 <a href="https://mirko-ivancic-portfolio.onrender.com">
-  <img src="https://skillicons.dev/icons?i=html" width="28" alt="Portfolio">
+  <img src="https://img.icons8.com/ios-filled/50/ffffff/domain.png" width="28" alt="Portfolio">
 </a>
